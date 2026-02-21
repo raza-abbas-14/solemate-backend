@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pdhxwbg",
+    "silhouette": "block-heel",
+    "material": "velvet",
+    "baseColor": "brown",
+    "trimColor": "tan",
+    "pattern": "floral",
+    "hardware": "crystal",
+    "imageUrl": "/images/generated/generated_block-heel_1771706014644_vhvw9r.png",
+    "createdAt": "2026-02-21T20:33:34.656Z"
+  },
+  {
+    "id": "pdhxwbg",
+    "silhouette": "sandal",
+    "material": "suede",
+    "baseColor": "maroon",
+    "trimColor": "blue",
+    "pattern": "geometric",
+    "hardware": "gold-chain",
+    "generatedImage": "/images/generated/generated_block-heel_1771706014644_vhvw9r.png",
+    "prompt": "Professional product photography of a women's elegant block heel pump shoe made of rich velvet fabric in rich chocolate brown color with warm tan trim accents, featuring intricate floral embroidery pattern embellished with sparkling crystal details. Studio lighting, pure white background, high-end fashion catalog style, sharp focus, 4K quality, photorealistic.",
+    "imageUrl": "/images/generated/generated_sandal_1771706114658_pzxy1k.png",
+    "createdAt": "2026-02-21T20:35:14.686Z"
+  }
+]

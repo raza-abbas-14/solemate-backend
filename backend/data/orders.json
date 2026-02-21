@@ -1,0 +1,29 @@
+[
+  {
+    "id": "vv7olup",
+    "design": {
+      "id": "pdhxwbg",
+      "silhouette": "sandal",
+      "material": "suede",
+      "baseColor": "maroon",
+      "trimColor": "blue",
+      "pattern": "geometric",
+      "hardware": "gold-chain",
+      "generatedImage": "/images/generated/generated_sandal_1771706114658_pzxy1k.png",
+      "prompt": "Professional product photography of a women's stylish open-toe sandal made of soft luxurious suede in deep maroon color with royal blue trim accents, featuring geometric pattern design adorned with a decorative gold chain. Studio lighting, pure white background, high-end fashion catalog style, sharp focus, 4K quality, photorealistic."
+    },
+    "customer": {
+      "id": "ez0qug5",
+      "name": "Syed Muhammad Raza Abbas Kazmi",
+      "email": "muhammadrazaabbas495@gmail.com",
+      "phone": "+923328582041",
+      "address": "Post office Khas Tobah Tehsil Pind Dadan Khan District Jhelum"
+    },
+    "size": 40,
+    "quantity": 1,
+    "price": 14700,
+    "status": "pending",
+    "createdAt": "2026-02-21T20:37:50.392Z",
+    "updatedAt": "2026-02-21T20:37:50.392Z"
+  }
+]
