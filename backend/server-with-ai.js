@@ -11,7 +11,7 @@
  * 4. Run: npm install
  * 5. Run: node server-with-ai.js
  */
-
+// Fixing the server file
 const express = require('express');
 const cors = require('cors');
 const bodyParser = require('body-parser');
